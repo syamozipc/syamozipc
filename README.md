@@ -10,7 +10,7 @@ I've covered the full cycle — requirements definition, development, infrastruc
 - **Testing**: Unit / Integration / E2E / VRT / Load Test
 
 ## AI / LLM
-- LLM application development (RAG)
+- RAG application development
 - MCP server development
 - Currently exploring: AI agents (agent loop, tool use)
 
