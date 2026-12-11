@@ -21,12 +21,6 @@ I've covered the full cycle — requirements definition, development, infrastruc
 - Fundamental Information Technology Engineer (基本情報技術者) — Japanese national certification by IPA
 - TOEIC L&R 895
 
-## Certifications
-- Claude Certified Architect – Professional / Developer – Professional
-- AWS Certified Solutions Architect – Associate
-- TOEIC L&R 895
-- Fundamental Information Technology Engineer (基本情報技術者) — Japanese national certification by IPA
-
 [Credly](https://www.credly.com/users/ryota-saito.ba8504f5/badges/credly)
 
 ## Writing (Japanese)
