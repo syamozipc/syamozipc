@@ -6,7 +6,7 @@ I've covered the full cycle — requirements definition, development, infrastruc
 - **Frontend**: TypeScript / React / Next.js / Vue.js
 - **Backend**: TypeScript (NestJS) / Go (Echo) / PHP (Laravel) / Ruby (Rails) / GraphQL
 - **Infrastructure**: AWS / GCP / Terraform
-- **Data**: RDB / Redis / MongoDB / BigQuery / Elasticsearch
+- **Data**: PostgreSQL / Redis / MongoDB / BigQuery / Elasticsearch
 - **Testing**: Unit / Integration / E2E / VRT / Load Test
 
 ## AI / LLM
